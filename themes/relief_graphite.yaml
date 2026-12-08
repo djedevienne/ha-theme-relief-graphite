@@ -1,0 +1,262 @@
+# ═══════════════════════════════════════════════════════════════
+#  THÈME "Relief Graphite" (2026-11-29)
+#  Inspiré d'une maquette « dashboard » sombre : fond graphite,
+#  cartes en dégradé avec ombre portée + liseré de lumière en haut,
+#  accents cyan / bleu électrique.
+# ═══════════════════════════════════════════════════════════════
+Relief Graphite:
+
+  # ── Typo ──
+  primary-font-family: "'Segoe UI', Roboto, 'Helvetica Neue', sans-serif"
+  paper-font-common-base_-_font-family: "var(--primary-font-family)"
+
+  # ── Fond : graphite avec vignettage léger ──
+  lovelace-background: >-
+    radial-gradient(ellipse at 50% 0%, rgba(255,255,255,0.05) 0%, transparent 60%),
+    linear-gradient(180deg, #252528 0%, #1d1d20 60%, #18181a 100%) fixed
+  primary-background-color: "#1d1d20"
+  secondary-background-color: "#26262a"
+
+  # ── Couleurs principales ──
+  primary-color: "#22d3ee"
+  accent-color: "#3b5bdb"
+  dark-primary-color: "#0ea5c4"
+  light-primary-color: "#a5f3fc"
+
+  # ── Textes ──
+  primary-text-color: "#f2f2f4"
+  secondary-text-color: "rgba(242,242,244,0.58)"
+  text-primary-color: "#ffffff"
+  disabled-text-color: "rgba(242,242,244,0.32)"
+  divider-color: "rgba(255,255,255,0.07)"
+
+  # ── Cartes en relief ──
+  #   background-color (repli uni) + dégradé pour ha-card
+  card-background-color: "#2e2e32"
+  ha-card-background: "linear-gradient(155deg, #3a3a3f 0%, #2e2e32 45%, #27272b 100%)"
+  ha-card-border-radius: "18px"
+  ha-card-border-width: "1px"
+  ha-card-border-color: "rgba(255,255,255,0.06)"
+  ha-card-box-shadow: >-
+    inset 0 1px 0 rgba(255,255,255,0.09),
+    inset 0 -1px 0 rgba(0,0,0,0.35),
+    0 10px 22px rgba(0,0,0,0.55),
+    0 2px 5px rgba(0,0,0,0.45)
+  ha-dialog-border-radius: "22px"
+
+  # ── Pop-ups, menus, more-info ──
+  mdc-theme-surface: "#2b2b2f"
+  ha-dialog-surface-background: "#2b2b2f"
+  dialog-background-color: "#2b2b2f"
+  input-fill-color: "rgba(0,0,0,0.25)"
+  input-ink-color: "#f2f2f4"
+  input-label-ink-color: "rgba(242,242,244,0.6)"
+  input-idle-line-color: "rgba(255,255,255,0.25)"
+  input-hover-line-color: "rgba(255,255,255,0.45)"
+  input-disabled-fill-color: "rgba(0,0,0,0.15)"
+  input-dropdown-icon-color: "rgba(242,242,244,0.7)"
+  # champs de saisie (Assist, listes, formulaires) : fond sombre, texte blanc
+  ha-color-form-background: "#1f1f23"
+  ha-color-form-background-hover: "#26262b"
+  ha-color-form-background-disabled: "#1a1a1d"
+  mdc-text-field-fill-color: "#1f1f23"
+  mdc-text-field-ink-color: "#ffffff"
+  mdc-text-field-label-ink-color: "rgba(242,242,244,0.6)"
+  mdc-text-field-idle-line-color: "rgba(255,255,255,0.25)"
+  mdc-text-field-hover-line-color: "rgba(255,255,255,0.45)"
+  mdc-text-field-disabled-fill-color: "rgba(0,0,0,0.15)"
+  mdc-text-field-disabled-ink-color: "rgba(242,242,244,0.4)"
+  mdc-select-fill-color: "#1f1f23"
+  mdc-select-ink-color: "#ffffff"
+  mdc-select-label-ink-color: "rgba(242,242,244,0.6)"
+  mdc-select-idle-line-color: "rgba(255,255,255,0.25)"
+  mdc-select-dropdown-icon-color: "rgba(242,242,244,0.7)"
+  mdc-theme-text-primary-on-background: "#ffffff"
+  mdc-theme-text-secondary-on-background: "rgba(242,242,244,0.6)"
+  code-editor-background-color: "#1d1d20"
+
+  # ── En-tête & barre latérale ──
+  app-header-background-color: "#1f1f22"
+  app-header-text-color: "#f2f2f4"
+  app-header-edit-background-color: "#34343a"
+  sidebar-background-color: "#1b1b1e"
+  sidebar-text-color: "rgba(242,242,244,0.75)"
+  sidebar-icon-color: "rgba(242,242,244,0.55)"
+  sidebar-selected-text-color: "#ffffff"
+  sidebar-selected-icon-color: "#22d3ee"
+
+  # ── Icônes & états ──
+  state-icon-color: "rgba(242,242,244,0.72)"
+  state-active-color: "#22d3ee"
+  state-on-color: "#22d3ee"
+  state-light-on-color: "#ffd166"
+  state-climate-heat-color: "#ff9f43"
+  state-climate-cool-color: "#22d3ee"
+  state-climate-auto-color: "#4ade80"
+  state-cover-open-color: "#3b82f6"
+  state-binary_sensor-active-color: "#ff9f43"
+  success-color: "#4ade80"
+  warning-color: "#ffb020"
+  error-color: "#ff5c5c"
+  info-color: "#22d3ee"
+
+  # ── Interrupteurs & sliders ──
+  switch-checked-color: "#22d3ee"
+  switch-checked-button-color: "#22d3ee"
+  switch-checked-track-color: "#0e7490"
+  switch-unchecked-button-color: "#8a8a92"
+  switch-unchecked-track-color: "rgba(0,0,0,0.45)"
+  paper-slider-knob-color: "#22d3ee"
+  paper-slider-active-color: "#3b5bdb"
+  paper-slider-container-color: "rgba(0,0,0,0.4)"
+
+  # ── Mushroom ──
+  mush-card-primary-font-weight: "600"
+  mush-card-secondary-color: "rgba(242,242,244,0.58)"
+  mush-chip-background: "linear-gradient(155deg, #3a3a3f, #2a2a2e)"
+  mush-chip-box-shadow: "inset 0 1px 0 rgba(255,255,255,0.08), 0 3px 8px rgba(0,0,0,0.45)"
+  mush-chip-border-radius: "12px"
+  mush-icon-border-radius: "12px"
+  mush-rgb-state-entity: "34, 211, 238"
+  mush-rgb-orange: "255, 159, 67"
+  mush-rgb-red: "255, 92, 92"
+  mush-rgb-blue: "59, 91, 219"
+  mush-rgb-green: "74, 222, 128"
+
+  # ── Bubble Card ──
+  bubble-main-background-color: "#2e2e32"
+  bubble-secondary-background-color: "rgba(0,0,0,0.22)"
+  bubble-accent-color: "#22d3ee"
+  bubble-border-radius: "18px"
+  bubble-pop-up-background-color: "rgba(38,38,42,0.97)"
+  bubble-pop-up-border-radius: "28px"
+  bubble-backdrop-background-color: "rgba(0,0,0,0.55)"
+  bubble-box-shadow: "inset 0 1px 0 rgba(255,255,255,0.08), 0 6px 14px rgba(0,0,0,0.5)"
+
+# ── Variante + : fond low-poly (/config/www/fonds/lowpoly_graphite.svg), cartes plus claires, ombres plus fortes ──
+Relief Graphite+:
+
+  # ── Typo ──
+  primary-font-family: "'Segoe UI', Roboto, 'Helvetica Neue', sans-serif"
+  paper-font-common-base_-_font-family: "var(--primary-font-family)"
+
+  # ── Fond : graphite avec vignettage léger ──
+  lovelace-background: "url('/local/fonds/lowpoly_graphite.svg?v=1') center / cover no-repeat fixed, #1a1a1d"
+  primary-background-color: "#1a1a1d"
+  secondary-background-color: "#26262a"
+
+  # ── Couleurs principales ──
+  primary-color: "#22d3ee"
+  accent-color: "#3b5bdb"
+  dark-primary-color: "#0ea5c4"
+  light-primary-color: "#a5f3fc"
+
+  # ── Textes ──
+  primary-text-color: "#ffffff"
+  secondary-text-color: "rgba(242,242,244,0.58)"
+  text-primary-color: "#ffffff"
+  disabled-text-color: "rgba(242,242,244,0.32)"
+  divider-color: "rgba(255,255,255,0.07)"
+
+  # ── Cartes en relief ──
+  #   background-color (repli uni) + dégradé pour ha-card
+  card-background-color: "#35353a"
+  ha-card-background: "linear-gradient(155deg, #47474d 0%, #37373c 45%, #2d2d32 100%)"
+  ha-card-border-radius: "18px"
+  ha-card-border-width: "1px"
+  ha-card-border-color: "rgba(255,255,255,0.08)"
+  ha-card-box-shadow: >-
+    inset 0 1px 0 rgba(255,255,255,0.14),
+    inset 0 -2px 0 rgba(0,0,0,0.35),
+    0 16px 32px rgba(0,0,0,0.70),
+    0 4px 8px rgba(0,0,0,0.55)
+  ha-dialog-border-radius: "22px"
+
+  # ── Pop-ups, menus, more-info ──
+  mdc-theme-surface: "#2b2b2f"
+  ha-dialog-surface-background: "#2b2b2f"
+  dialog-background-color: "#2b2b2f"
+  input-fill-color: "rgba(0,0,0,0.25)"
+  input-ink-color: "#f2f2f4"
+  input-label-ink-color: "rgba(242,242,244,0.6)"
+  input-idle-line-color: "rgba(255,255,255,0.25)"
+  input-hover-line-color: "rgba(255,255,255,0.45)"
+  input-disabled-fill-color: "rgba(0,0,0,0.15)"
+  input-dropdown-icon-color: "rgba(242,242,244,0.7)"
+  # champs de saisie (Assist, listes, formulaires) : fond sombre, texte blanc
+  ha-color-form-background: "#1f1f23"
+  ha-color-form-background-hover: "#26262b"
+  ha-color-form-background-disabled: "#1a1a1d"
+  mdc-text-field-fill-color: "#1f1f23"
+  mdc-text-field-ink-color: "#ffffff"
+  mdc-text-field-label-ink-color: "rgba(242,242,244,0.6)"
+  mdc-text-field-idle-line-color: "rgba(255,255,255,0.25)"
+  mdc-text-field-hover-line-color: "rgba(255,255,255,0.45)"
+  mdc-text-field-disabled-fill-color: "rgba(0,0,0,0.15)"
+  mdc-text-field-disabled-ink-color: "rgba(242,242,244,0.4)"
+  mdc-select-fill-color: "#1f1f23"
+  mdc-select-ink-color: "#ffffff"
+  mdc-select-label-ink-color: "rgba(242,242,244,0.6)"
+  mdc-select-idle-line-color: "rgba(255,255,255,0.25)"
+  mdc-select-dropdown-icon-color: "rgba(242,242,244,0.7)"
+  mdc-theme-text-primary-on-background: "#ffffff"
+  mdc-theme-text-secondary-on-background: "rgba(242,242,244,0.6)"
+  code-editor-background-color: "#1d1d20"
+
+  # ── En-tête & barre latérale ──
+  app-header-background-color: "#1f1f22"
+  app-header-text-color: "#f2f2f4"
+  app-header-edit-background-color: "#34343a"
+  sidebar-background-color: "#1b1b1e"
+  sidebar-text-color: "rgba(242,242,244,0.75)"
+  sidebar-icon-color: "rgba(242,242,244,0.55)"
+  sidebar-selected-text-color: "#ffffff"
+  sidebar-selected-icon-color: "#22d3ee"
+
+  # ── Icônes & états ──
+  state-icon-color: "rgba(242,242,244,0.72)"
+  state-active-color: "#22d3ee"
+  state-on-color: "#22d3ee"
+  state-light-on-color: "#ffd166"
+  state-climate-heat-color: "#ff9f43"
+  state-climate-cool-color: "#22d3ee"
+  state-climate-auto-color: "#4ade80"
+  state-cover-open-color: "#3b82f6"
+  state-binary_sensor-active-color: "#ff9f43"
+  success-color: "#4ade80"
+  warning-color: "#ffb020"
+  error-color: "#ff5c5c"
+  info-color: "#22d3ee"
+
+  # ── Interrupteurs & sliders ──
+  switch-checked-color: "#22d3ee"
+  switch-checked-button-color: "#22d3ee"
+  switch-checked-track-color: "#0e7490"
+  switch-unchecked-button-color: "#8a8a92"
+  switch-unchecked-track-color: "rgba(0,0,0,0.45)"
+  paper-slider-knob-color: "#22d3ee"
+  paper-slider-active-color: "#3b5bdb"
+  paper-slider-container-color: "rgba(0,0,0,0.4)"
+
+  # ── Mushroom ──
+  mush-card-primary-font-weight: "600"
+  mush-card-secondary-color: "rgba(242,242,244,0.58)"
+  mush-chip-background: "linear-gradient(155deg, #4a4a50, #333338)"
+  mush-chip-box-shadow: "inset 0 1px 0 rgba(255,255,255,0.08), 0 3px 8px rgba(0,0,0,0.45)"
+  mush-chip-border-radius: "12px"
+  mush-icon-border-radius: "12px"
+  mush-rgb-state-entity: "34, 211, 238"
+  mush-rgb-orange: "255, 159, 67"
+  mush-rgb-red: "255, 92, 92"
+  mush-rgb-blue: "59, 91, 219"
+  mush-rgb-green: "74, 222, 128"
+
+  # ── Bubble Card ──
+  bubble-main-background-color: "#37373c"
+  bubble-secondary-background-color: "rgba(0,0,0,0.22)"
+  bubble-accent-color: "#22d3ee"
+  bubble-border-radius: "18px"
+  bubble-pop-up-background-color: "rgba(38,38,42,0.97)"
+  bubble-pop-up-border-radius: "28px"
+  bubble-backdrop-background-color: "rgba(0,0,0,0.55)"
+  bubble-box-shadow: "inset 0 1px 0 rgba(255,255,255,0.08), 0 6px 14px rgba(0,0,0,0.5)"
